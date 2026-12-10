@@ -2,7 +2,7 @@
 
 All notable changes to XPUB Watch are documented here.
 
-## [0.5.0-beta.1] - unreleased
+## [0.5.0-beta.1] - 2026-12-10
 
 Hardening release. Upgrading from 0.4.0-beta.1 keeps all wallets, events and
 settings; see "Upgrading from 0.4" in the README.

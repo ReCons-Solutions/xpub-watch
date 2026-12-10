@@ -97,8 +97,8 @@ The first stable release is **1.0.0** (no 0.5.0 final).
 
 | Step | Version | Gate |
 |---|---|---|
-| 1 | `0.5.0-beta.1` | field test §3 complete incl. a real small spend; PR #1 merged; tag |
-| 2 | `0.5.0-beta.N` | 14 days continuous operation without an incident: no missed or duplicate alert, no crash, no unexplained DOWN on the outage monitor; fixes only |
+| 1 | `0.5.0-beta.1` | field test §3 complete (install, upgrade, outage alarm, Telegram, real receive); PR #1 merged; tag. Done 2026-12-10 |
+| 2 | `0.5.0-beta.N` | a real small spend: exactly one SPEND (mempool) and one SPEND CONFIRMED alert, no RECEIVE for the change; 14 days continuous operation without an incident: no missed or duplicate alert, no crash, no unexplained DOWN on the outage monitor; fixes only |
 | 3 | `1.0.0-rc.1` | installed as an upgrade with `deploy-to-mynode.sh`: wallet count unchanged; restore from a backup tried once |
 | 4 | `1.0.0` | 7 days on the release candidate without a finding; no open bug affecting alerts or data |
 
